@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>POSSAP - Tinted Glass Permit</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #f0f0eb; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+  <!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>POSSAP - Tinted Glass Permit</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #f0f0eb; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+.page { max-width: 430px; margin: 0 auto; background: #f0f0eb; min-height: 100vh; display: flex; flex-direction: column; }
+
+/* TOP BAR */
+.topbar { background: #0a1635; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; }
+.topbar-logos { display: flex; align-items: center; gap: 10px; }
+.topbar-logos img { width: 42px; height: 42px; object-fit: contain; }
+.hamburger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+.hamburger span { display: block; width: 24px; height: 2px; background: #fff; border-radius: 2px; }
+
+/* STEPPER */
+.stepper { background: #ffffff; padding: 14px 20px; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.step-done { width: 30px; height: 30px; border-radius: 50%; background: #1a9e75; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.step-done svg { width: 15px; height: 15px; }
+.step-arrow { color: #aaa; font-size: 18px; line-height: 1; }
+.step-active { width: 30px; height: 30px; border-radius: 50%; background: #0a1635; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.step-active-dot { width: 11px; height: 11px; border-radius: 50%; background: #fff; }
+.step-label { font-size: 13px; color: #0a1635; font-weight: 600; letter-spacing: 0.2px; }
+
+/* CARD */
+.card { background: #ffffff; margin: 16px; border-radius: 14px; padding: 22px 20px 30px; box-shadow: 0 2px 14px rgba(0,0,0,0.08); flex: 1 0 auto; }
+.card-title { font-size: 14px; font-weight: 800; color: #0a1635; letter-spacing: 0.4px; text-transform: uppercase; margin-bottom: 22px; line-height: 1.4; }
+
+.field { margin-bottom: 14px; }
+.field-label { font-size: 11px; color: #9a9a9a; text-transform: capitalize; letter-spacing: 0.15px; margin-bottom: 2px; }
+.field-value { font-size: 15px; font-weight: 600; color: #111; }
+.field-value.large { font-size: 17px; color: #0a1635; }
+.field-empty { font-size: 13px; color: #e0e0e0; }
+
+.divider { height: 0.5px; background: #ebebeb; margin: 4px 0 14px; }
+
+.details-label { font-size: 11px; color: #9a9a9a; margin-bottom: 7px; text-transform: capitalize; }
+.details-text { font-size: 13px; color: #444; line-height: 1.7; text-align: justify; }
+
+/* FOOTER */
+.footer { background: #0a1635; padding: 28px 20px 24px; text-align: center; margin-top: 8px; }
+.footer-icons { display: flex; justify-content: center; gap: 28px; margin-bottom: 22px; }
+.footer-icon { width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.22); display: flex; align-items: center; justify-content: center; }
+.footer-icon svg { width: 17px; height: 17px; }
+.footer-links { display: flex; flex-direction: column; gap: 8px; margin-bottom: 26px; }
+.footer-links a { color: rgba(255,255,255,0.72); font-size: 13px; text-decoration: none; }
+.footer-links a:hover { color: #fff; }
+.footer-logo { width: 58px; height: 58px; margin: 0 auto 14px; }
+.footer-tagline { color: rgba(255,255,255,0.48); font-size: 11px; line-height: 1.6; } </style>
+
+</head>
+<body>
+<div class="page">
+
+  <!-- TOP BAR -->
+
+  <div class="topbar">
+    <div class="topbar-logos">
+      <img src="police.png" alt="Nigeria Police Force">
+      <img src="PossapLogo.svg" alt="POSSAP Logo">
+    </div>
+    <div class="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- STEPPER -->
+
+  <div class="stepper">
+    <div class="step-done">
+      <svg viewBox="0 0 16 16" fill="none">
+        <path d="M3 8.5L6.5 12L13 5" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="step-arrow">›</div>
+    <div class="step-active">
+      <div class="step-active-dot"></div>
+    </div>
+    <span class="step-label">Document Info</span>
+  </div>
+
+  <!-- CARD -->
+
+  <div class="card">
+    <div class="card-title">Applicant Request<br>Information</div>
+
+```
+<div class="field">
+  <div class="field-label">Applicant Name</div>
+  <div class="field-value large">TUKUR ALIYU MUHAMMAD</div>
+</div>
+<div class="divider"></div>
+
+<div class="field">
+  <div class="field-label">Service Name</div>
+  <div class="field-value">TINTED GLASS PERMIT</div>
+</div>
+<div class="divider"></div>
+
+<div class="field">
+  <div class="field-label">Command Name</div>
+  <div class="field-empty">&nbsp;</div>
+</div>
+<div class="field">
+  <div class="field-label">Command State</div>
+  <div class="field-empty">&nbsp;</div>
+</div>
+<div class="field">
+  <div class="field-label">Command LGA</div>
+  <div class="field-empty">&nbsp;</div>
+</div>
+<div class="divider"></div>
+
+<div class="field">
+  <div class="field-label">Approval Number</div>
+  <div class="field-value">PSS052900876098697</div>
+</div>
+<div class="divider"></div>
+
+<div class="field">
+  <div class="field-label">Request Date</div>
+  <div class="field-value">9/25/2025&nbsp;&nbsp;11:23:05 AM</div>
+</div>
+<div class="divider"></div>
+
+<div class="field">
+  <div class="field-label">Approval Date</div>
+  <div class="field-value large">10/28/2025&nbsp;&nbsp;9:30:11 AM</div>
+</div>
+<div class="divider"></div>
+
+<div>
+  <div class="details-label">Details of Certificate</div>
+  <div class="details-text">
+    The Deputy Inspector-General of police, Department of Operations, has approved the use of tinted glass on the vehicle with the following details in accordance with Section 66(2) of the National Road Traffic Regulations (1997) and Section 1(1) of the Motor Vehicle (Prohibition of Tinted Glass) Act, Laws of the Federation of Nigeria
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <div class="footer">
+    <div class="footer-icons">
+      <div class="footer-icon">IG</div>
+      <div class="footer-icon">FB</div>
+      <div class="footer-icon">YT</div>
+    </div>
+
+```
+<div class="footer-links">
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms Of Use</a>
+</div>
+
+<div class="footer-logo">
+  <img src="PossapLogo.svg" alt="POSSAP Logo" style="width: 58px; height: 58px; object-fit: contain;">
+</div>
+
+<div class="footer-tagline">
+  A secure way to request and pay for your Police Specialized Services online.
+</div>
+```
+
+  </div>
+
+</div>
+</body>
+</html>
